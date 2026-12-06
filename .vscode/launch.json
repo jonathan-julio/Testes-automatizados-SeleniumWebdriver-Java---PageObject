@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Publicus - editar colaborador (F5)",
+      "request": "launch",
+      "mainClass": "br.ufrn.publicus.EditarColaboradorPageObjectTest",
+      "projectName": "teste-editar-colaborador"
+    }
+  ]
+}
